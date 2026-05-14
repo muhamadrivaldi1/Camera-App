@@ -102,17 +102,6 @@ py -3.11 main.py
 
 Semua hasil gambar akan otomatis disimpan ke folder:
 
-```text
-captures/
-```
-
-Contoh hasil file:
-
-```text
-capture_20250515_101200.jpg
-burst_20250515_101205_1.jpg
-```
-
 ---
 
 ## Konfigurasi Kamera
